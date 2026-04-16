@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | My Simple Website</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌐</text></svg>">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="images/logo.png" alt="Site Logo" class="logo-img" onerror="this.src='https://placehold.co/40x40?text=Logo'">
+                <span>MyWebsite</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Welcome to My Simple Website</h1>
+            <p>Your journey to learn GitHub Pages starts here! 🚀</p>
+            <button id="funFactBtn" class="btn">✨ Show me a fun fact</button>
+            <p id="funFactDisplay" class="fact-box"></p>
+        </section>
+
+        <section class="info-card">
+            <h2>Live Clock & Greeting</h2>
+            <div id="clock" class="clock"></div>
+            <p id="greeting" class="greeting"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> My Simple Website | Built for GitHub learning</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
